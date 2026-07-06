@@ -1,0 +1,6 @@
+{
+  "name": "Editor de Clips de Video con IA",
+  "description": "SaaS premium para convertir videos largos en clips virales verticales con subtítulos animados y emojis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
